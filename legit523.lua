@@ -1,9 +1,4 @@
--- =========================================================
---  VHAGAR — AUTO PARRY (Versao Padrao / Sem Medal)
---  Tracker: hookfunction em mt.Render
---  Captura posicao visual interpolada sem rawset
---  FakeBall ignorada | Fireball rebatida por proximidade
--- =========================================================
+
 
 local CoreGui             = game:GetService("CoreGui")
 local UserInputService    = game:GetService("UserInputService")
